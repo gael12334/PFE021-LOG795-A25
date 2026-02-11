@@ -1,5 +1,7 @@
 ## Technical Debt Analyzer
 
+wiki: https://github.com/gael12334/PFE021-LOG795-A25/blob/main/doc/wiki/wiki.md
+
 ### How to run the application:
 
 1. Navigate to the ```web``` folder
